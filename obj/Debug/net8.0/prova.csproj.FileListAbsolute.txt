@@ -1,0 +1,14 @@
+C:\Users\452305624\prova\obj\Debug\net8.0\prova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452305624\prova\obj\Debug\net8.0\prova.AssemblyInfoInputs.cache
+C:\Users\452305624\prova\obj\Debug\net8.0\prova.AssemblyInfo.cs
+C:\Users\452305624\prova\obj\Debug\net8.0\prova.csproj.CoreCompileInputs.cache
+C:\Users\452305624\prova\bin\Debug\net8.0\prova.exe
+C:\Users\452305624\prova\bin\Debug\net8.0\prova.deps.json
+C:\Users\452305624\prova\bin\Debug\net8.0\prova.runtimeconfig.json
+C:\Users\452305624\prova\bin\Debug\net8.0\prova.dll
+C:\Users\452305624\prova\bin\Debug\net8.0\prova.pdb
+C:\Users\452305624\prova\obj\Debug\net8.0\prova.dll
+C:\Users\452305624\prova\obj\Debug\net8.0\refint\prova.dll
+C:\Users\452305624\prova\obj\Debug\net8.0\prova.pdb
+C:\Users\452305624\prova\obj\Debug\net8.0\prova.genruntimeconfig.cache
+C:\Users\452305624\prova\obj\Debug\net8.0\ref\prova.dll
