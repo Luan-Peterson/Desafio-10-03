@@ -1,0 +1,25 @@
+1 = vai dar erro pois, classes abstratas sao utilizadas para heranças;
+
+2 = "+" é um atributo public e "-" é um atributo private;
+
+3 = gerente e desenvolvedor, herdam os atributos e metodos da classe mãe, podendo instanciar os atributos abertos para alteração. E os metodos abstract sao herdados
+para serem modificados de acordo com as classes filhas;
+
+4 = pois se elas forem abstract nao sera considerada uma classe herdada;
+
+5 = 
+
+
+teoria
+
+1 = é um sistema de separação de informações no codigo atraves classes formadas por 4 estruturas abstração, encapsulamento, polimorfismo e herança;
+
+2 = encapsular informação, para que sejam instanciadas apenas na program;
+
+3 = classe é o codigo encapsulado e objeto é a instancia para a program;
+
+4 = permite que outras classes herdem atributos e metodos de uma classe mae, evitando a repetiçao escrita de codigos. basicamente é um encurtador de propriedades
+
+5 = é uma classe que envia apenas as informações necessarias. deve ser usada em heranças
+
+6 = 
